@@ -1,0 +1,1 @@
+Zbiór wszystkich materiałów w formie wizualnej
