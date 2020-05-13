@@ -1,1 +1,1 @@
-![Logo projektu](https://www.overleaf.com/project/5ebbfca469c1850001201bf4/file/5ebbfca469c1850001201bf5)
+![Logo projektu](https://raw.githubusercontent.com/226205/BiR_Project-Praca_Inzynierska/master/birproject.png)
