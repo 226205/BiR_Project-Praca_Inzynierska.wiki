@@ -1,0 +1,1 @@
+![Logo projektu](https://www.overleaf.com/project/5ebbfca469c1850001201bf4/file/5ebbfca469c1850001201bf5)
